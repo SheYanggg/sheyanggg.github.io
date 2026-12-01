@@ -3,88 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research projects and publications by Yang She, a Ph.D. candidate working on computational welding and scientific machine learning.">
-  <title>Yang She | Academic Homepage</title>
-  <link rel="stylesheet" href="./style.css?v=3dfb4e0665cb">
+  <title>Yang She | Computational Welding</title>
+  <meta name="description" content="Yang She studies heat flow and weld formation at Beijing Institute of Technology using welding experiments, finite-element simulation, and physics-informed machine learning.">
+  <link rel="canonical" href="https://sheyanggg.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yang She | Computational Welding">
+  <meta property="og:description" content="How does a moving arc heat metal and shape a weld? Explore my research on thermal modeling and magnetic-field-assisted welding.">
+  <meta property="og:url" content="https://sheyanggg.github.io/">
+  <meta property="og:image" content="https://sheyanggg.github.io/portrait.jpg">
+  <meta property="og:image:alt" content="Portrait of Yang She">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="./style.css?v=8c0362a62e9d">
 </head>
 <body>
   <a class="skip-link" href="#about">Skip to content</a>
   <div class="site-top">
     <header class="site-header shell">
-      <a class="brand" href="./">Yang She</a>
+      <a class="brand" href="./" aria-current="page">Yang She</a>
       <nav class="site-nav" aria-label="Sections">
         <a href="./about.html">About</a>
         <a href="./projects.html">Projects</a>
         <a href="./publications.html">Publications</a>
       </nav>
     </header>
-    <section class="banner" aria-labelledby="name">
-      <div class="banner-inner shell">
-        <p class="eyebrow">Beijing Institute of Technology</p>
-        <h1 id="name">Yang She</h1>
-        <p class="banner-description">Computational welding and scientific machine learning</p>
-      </div>
-    </section>
   </div>
-
-  <div class="content-layout shell">
-    <main class="feed">
-      <article class="post-card" id="about" aria-labelledby="about-title">
-        <div class="post-body">
-          <h2 id="about-title">About me</h2>
-          <p>I am a Ph.D. candidate in Materials Science and Engineering at Beijing Institute of Technology, advised by Prof. Xinghua Yu.</p>
-          <p>I study how heat and stress develop during welding using finite-element simulation and physics-informed machine learning.</p>
-          <a class="read-link" href="./about.html">More about my research and background</a>
-        </div>
-      </article>
-
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <h2 class="section-title" id="projects-title">Selected projects</h2>
-          <a class="read-link" href="./projects.html">All projects</a>
-        </div>
-        <ul class="project-feed" role="list">
-          <li>
-            <article class="post-card">
-              <div class="post-cover cover-thermal" aria-hidden="true"></div>
-              <div class="post-body">
-                <p class="post-meta">Doctoral research · September 2024–present</p>
-                <h3><a href="./projects.html#thermal-modeling">Physics-informed thermal modeling for wire arc additive manufacturing</a></h3>
-                <p class="details">Developed physics-informed PyTorch models for transient temperature prediction in single-track wire arc deposition and evaluated them against finite-element reference solutions.</p>
-                <a class="read-link" href="./projects.html#thermal-modeling" aria-label="Read project: Physics-informed thermal modeling">Read project</a>
-              </div>
-            </article>
-          </li>
-          <li>
-            <article class="post-card">
-              <div class="post-cover cover-field" aria-hidden="true"></div>
-              <div class="post-body">
-                <p class="post-meta">Study lead · First author</p>
-                <h3><a href="./projects.html#magnetic-welding">Magnetic-field-assisted TIG welding</a></h3>
-                <p class="details">Designed the methodology and curated the data for a study of how field direction affects arc deflection, weld bead geometry, and grain size near the fusion line.</p>
-                <a class="read-link" href="./projects.html#magnetic-welding" aria-label="Read project: Magnetic-field-assisted TIG welding">Read project</a>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
-
-    </main>
-
-    <aside class="sidebar" aria-label="Researcher profile">
-      <section class="profile-card" aria-labelledby="profile-name">
-        <img class="portrait" src="./portrait.jpg" alt="Portrait of Yang She" width="344" height="286" fetchpriority="high">
-        <div class="profile-body">
-          <h2 id="profile-name">Yang She</h2>
-          <p class="details">Ph.D. candidate<br>Beijing Institute of Technology</p>
-          <nav class="profile-links" aria-label="External profiles">
+  <main>
+    <section id="about" class="banner home-intro" aria-labelledby="name">
+      <div class="shell intro-layout">
+        <div class="intro-copy">
+          <p class="eyebrow">Ph.D. candidate · Beijing Institute of Technology</p>
+          <h1 id="name">Yang She</h1>
+          <p class="research-lead">I study how a moving welding arc heats metal and shapes the joint it leaves behind.</p>
+          <p class="research-bio">I use finite-element simulations and physics-informed machine learning to predict how metal heats and cools during deposition. In the lab, I study how magnetic fields steer the arc and change the weld that forms.</p>
+          <nav class="intro-links" aria-label="Researcher links">
+            <a href="./about.html">About me</a>
             <a href="https://scholar.google.com/citations?user=sxteG-IAAAAJ&amp;hl=en">Google Scholar</a>
             <a href="https://github.com/SheYanggg">GitHub</a>
           </nav>
         </div>
-      </section>
-    </aside>
-  </div>
+        <img class="intro-portrait" src="./portrait.jpg" alt="Portrait of Yang She" width="344" height="286" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="home-projects shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="projects-title">Selected projects</h2>
+        <a class="read-link" href="./projects.html">All projects</a>
+      </div>
+      <ul class="project-feed selected-grid" role="list">
+        <li>
+          <article class="post-card">
+            <div class="post-cover cover-thermal" aria-hidden="true"></div>
+            <div class="post-body">
+              <p class="post-meta">Doctoral research · Computational modeling</p>
+              <h3><a href="./projects.html#thermal-modeling">Predicting how a track of deposited metal cools</a></h3>
+              <p>In wire arc additive manufacturing, the heat source moves as it deposits metal. I build physics-informed models in PyTorch to predict the temperature along a single track and test those predictions against finite-element simulations.</p>
+              <a class="read-link" href="./projects.html#thermal-modeling">Explore the thermal model</a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="post-card">
+            <div class="post-cover cover-field" aria-hidden="true"></div>
+            <div class="post-body">
+              <p class="post-meta">First-author paper · <cite>Materials Letters</cite> · 2026</p>
+              <h3><a href="./projects.html#magnetic-welding">Steering a welding arc with a magnetic field</a></h3>
+              <p>I designed a study of how field direction changes a steel weld. With the field pointing along +x, grains at the fusion line measured 3.47 µm. With the field along +y, they measured 3.99 µm.</p>
+              <div class="paper-links">
+                <a class="read-link" href="./projects.html#magnetic-welding">Explore the experiment</a>
+                <a class="read-link" href="https://doi.org/10.1016/j.matlet.2026.140372">Read the paper</a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
 
   <footer class="site-footer shell">
     <span>Yang She</span>
